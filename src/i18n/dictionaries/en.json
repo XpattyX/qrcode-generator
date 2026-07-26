@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Free QR Code Generator | Create QR Codes Online Instantly",
+    "description": "Create free, high-quality QR codes for URLs, text and more in seconds. No sign-up, no watermark. Download as PNG or generate in bulk.",
+    "ogAlt": "QR Code Generator preview"
+  },
+  "brand": {
+    "name": "QuickQR"
+  },
+  "header": {
+    "tagline": "Free & Secure",
+    "trustBadge": "No sign-up required"
+  },
+  "hero": {
+    "title": "Create QR codes",
+    "titleAccent": "in seconds",
+    "subtitle": "Fast, free, and privacy-friendly. Everything runs in your browser."
+  },
+  "trust": {
+    "noSignup": "No sign-up",
+    "private": "100% private",
+    "free": "Always free",
+    "instant": "Instant download"
+  },
+  "mode": {
+    "single": "Single QR",
+    "bulk": "Bulk generate"
+  },
+  "type": {
+    "url": "URL",
+    "text": "Text"
+  },
+  "form": {
+    "inputLabel": "Enter your {type}",
+    "placeholder": "Enter your {type}",
+    "livePreview": "Live preview",
+    "download": "Download PNG",
+    "downloading": "Preparing...",
+    "placeholderHint": "www.example.com"
+  },
+  "bulk": {
+    "title": "Bulk QR code generator",
+    "subtitle": "Generate multiple QR codes at once and download them as a ZIP",
+    "quickImportTitle": "Quick import",
+    "quickImportHint": "One entry per line",
+    "quickImportPlaceholder": "Enter multiple {type}s, one per line...",
+    "importButton": "Import list",
+    "entriesTitle": "Entries",
+    "addEntry": "Add",
+    "filenamePlaceholder": "Filename",
+    "previewTitle": "Preview",
+    "previewCount": "{count} QR codes",
+    "downloadAll": "Download all as ZIP",
+    "downloadHint": "Downloads {count} QR codes"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "madeWith": "Built for speed, privacy and simplicity."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "th": "ไทย"
+  },
+  "cookie": {
+    "title": "Cookie consent",
+    "message": "We use cookies to understand site usage via Google Analytics. Your QR code content always stays in your browser and is never uploaded.",
+    "accept": "Accept",
+    "decline": "Decline"
+  }
+}

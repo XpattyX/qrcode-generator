@@ -7,17 +7,19 @@ const QRCodeGenerator = ({ text, size = 256 }) => {
   const [qrCodeUrl, setQrCodeUrl] = useState("");
 
   useEffect(() => {
+    let active = true;
+
     const generateQRCode = async () => {
       try {
         const url = await QRCode.toDataURL(text, {
           width: size,
           margin: 2,
           color: {
-            dark: "#000000",
+            dark: "#0f172a",
             light: "#ffffff",
           },
         });
-        setQrCodeUrl(url);
+        if (active) setQrCodeUrl(url);
       } catch (err) {
         console.error("Error generating QR code:", err);
       }
@@ -26,6 +28,10 @@ const QRCodeGenerator = ({ text, size = 256 }) => {
     if (text) {
       generateQRCode();
     }
+
+    return () => {
+      active = false;
+    };
   }, [text, size]);
 
   if (!text) {
@@ -33,8 +39,11 @@ const QRCodeGenerator = ({ text, size = 256 }) => {
   }
 
   return (
-    <div>
-      {qrCodeUrl && (
+    <div
+      className="flex items-center justify-center"
+      style={{ width: size, height: size }}
+    >
+      {qrCodeUrl ? (
         <img
           src={qrCodeUrl}
           alt="QR Code"
@@ -42,8 +51,12 @@ const QRCodeGenerator = ({ text, size = 256 }) => {
           width={size}
           height={size}
         />
+      ) : (
+        <div
+          className="rounded-lg bg-slate-100 animate-pulse"
+          style={{ width: size, height: size }}
+        />
       )}
-      
     </div>
   );
 };

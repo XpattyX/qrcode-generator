@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "สร้าง QR Code ออนไลน์ฟรี | เครื่องมือสร้างคิวอาร์โค้ด",
+    "description": "สร้าง QR Code ฟรี คุณภาพสูง สำหรับ URL หรือข้อความ ได้ในไม่กี่วินาที ไม่ต้องสมัครสมาชิก ไม่มีลายน้ำ ดาวน์โหลดเป็น PNG หรือสร้างพร้อมกันหลายรายการ",
+    "ogAlt": "ตัวอย่างเครื่องมือสร้าง QR Code"
+  },
+  "brand": {
+    "name": "QuickQR"
+  },
+  "header": {
+    "tagline": "ใช้งานฟรีและปลอดภัย",
+    "trustBadge": "ไม่ต้องสมัครสมาชิก"
+  },
+  "hero": {
+    "title": "สร้าง QR Code",
+    "titleAccent": "ได้ในไม่กี่วินาที",
+    "subtitle": "รวดเร็ว ฟรี และไม่เก็บข้อมูลของคุณ ทำงานทั้งหมดในเบราว์เซอร์"
+  },
+  "trust": {
+    "noSignup": "ไม่ต้องสมัครสมาชิก",
+    "private": "ข้อมูลเป็นส่วนตัว 100%",
+    "free": "ใช้งานฟรีตลอด",
+    "instant": "ดาวน์โหลดได้ทันที"
+  },
+  "mode": {
+    "single": "สร้างทีละรายการ",
+    "bulk": "สร้างหลายรายการ"
+  },
+  "type": {
+    "url": "ลิงก์ (URL)",
+    "text": "ข้อความ"
+  },
+  "form": {
+    "inputLabel": "กรอก {type} ของคุณ",
+    "placeholder": "กรอก {type} ของคุณ",
+    "livePreview": "ตัวอย่างแบบสด",
+    "download": "ดาวน์โหลด PNG",
+    "downloading": "กำลังเตรียมไฟล์...",
+    "placeholderHint": "www.example.com"
+  },
+  "bulk": {
+    "title": "สร้าง QR Code หลายรายการ",
+    "subtitle": "สร้าง QR Code พร้อมกันหลายรายการ และดาวน์โหลดเป็นไฟล์ ZIP",
+    "quickImportTitle": "นำเข้าข้อมูลด่วน",
+    "quickImportHint": "หนึ่งรายการต่อบรรทัด",
+    "quickImportPlaceholder": "กรอก {type} หลายรายการ หนึ่งรายการต่อบรรทัด...",
+    "importButton": "นำเข้ารายการ",
+    "entriesTitle": "รายการ",
+    "addEntry": "เพิ่ม",
+    "filenamePlaceholder": "ชื่อไฟล์",
+    "previewTitle": "ตัวอย่าง",
+    "previewCount": "{count} QR Code",
+    "downloadAll": "ดาวน์โหลดทั้งหมดเป็น ZIP",
+    "downloadHint": "ดาวน์โหลด {count} QR Code"
+  },
+  "footer": {
+    "rights": "สงวนสิทธิ์ทุกประการ",
+    "madeWith": "ออกแบบให้รวดเร็ว ปลอดภัย และใช้งานง่าย"
+  },
+  "language": {
+    "label": "ภาษา",
+    "en": "English",
+    "th": "ไทย"
+  },
+  "cookie": {
+    "title": "ความยินยอมใช้คุกกี้",
+    "message": "เราใช้คุกกี้เพื่อวิเคราะห์การใช้งานเว็บไซต์ผ่าน Google Analytics ข้อมูล QR Code ของคุณจะอยู่ในเบราว์เซอร์เท่านั้น ไม่ถูกอัปโหลดไปที่ใด",
+    "accept": "ยอมรับ",
+    "decline": "ปฏิเสธ"
+  }
+}
